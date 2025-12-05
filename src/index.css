@@ -1,0 +1,42 @@
+/* Estilos para o CardLutador (ListaPersonagens e Pesquisar) */
+.card-personagem {
+  background-color: var(--mk-dark-gray);
+  width: 220px; /* Largura padrão do card */
+  border: 1px solid #444;
+  transition: transform 0.2s, box-shadow 0.2s;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+  overflow: hidden;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.card-personagem:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 8px 16px rgba(204, 0, 0, 0.8); /* Destaque vermelho ao passar o mouse */
+  cursor: pointer;
+}
+
+.card-personagem img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.card-personagem h3 {
+  font-size: 1.2em;
+  margin: 10px 0 5px 0;
+  color: var(--mk-yellow);
+}
+
+.card-personagem p {
+  color: var(--mk-white);
+}
+
+/* Container para alinhar os cards (usado em ListaPersonagens.js) */
+.lista-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  padding-top: 20px;
+}
